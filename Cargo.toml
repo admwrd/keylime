@@ -4,5 +4,6 @@ version = "0.0.1"
 edition = "2024"
 license =  "MIT OR Apache-2.0 OR BSD-3-Clause"
 keywords = ["cache", "keyval"]
+description = "Data cache plateform using Key Value stores."
 
 [dependencies]
